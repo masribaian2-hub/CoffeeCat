@@ -1,0 +1,34 @@
+.footer {
+  background-color: black;
+  color: #cbcbcb;
+  font-family: "ubuntu condensed", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  flex-direction: column;
+}
+.footer > .logo-footer img {
+  opacity: 0.5;
+}
+.footer > .links-wrapper {
+  margin-top: 40px;
+  margin-bottom: 40px;
+  width: 400px;
+}
+
+.footer > .social-media-icon-wrapper {
+  margin-top: 40px;
+  margin-bottom: 40px;
+  width: 300px;
+  display: flex;
+  justify-content: space-around;
+}
+.footer > .social-media-icon-wrapper a {
+  font-size: 1.5em;
+  color: #cbcbcb;
+  transition: 0.5s;
+}
+.footer > .social-media-icon-wrapper a:hover {
+  color: #683A26;
+}

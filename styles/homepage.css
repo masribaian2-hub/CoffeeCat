@@ -1,0 +1,53 @@
+.hero-section {
+    background-image: url('../images/backgrounds/coffeeshop.jpg');
+    padding: 100px 0;
+    height: 300px;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.hero-section > .top-heading {
+    padding: 0px 5px;
+    background-color: black;
+    color: #cbcbcb;
+    width: 180px;
+    border-radius: 2px;
+}
+.hero-section > .bottom-heading {
+    padding: 0px 5px;
+    background-color: #683A26;
+    color: black;
+    width: 140px;
+    border-radius: 2px;
+    margin-top: 15px;
+}
+.features-section {
+    height: 400px;
+    background-image: url('../images/backgrounds/coffeebeans.jpg');
+    background-color: #cbcbcb;
+    border-top: 10px solid black;
+    color: #cbcbcb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "ubuntu condensed", sans-serif;
+    box-shadow: inset 0px -50px 100px -3px rgba(0, 0, 0, 0.99);
+}
+.features-section > .columns-wrapper {
+    width: 1000px;
+    display: flex;
+    justify-content: space-between;
+}
+.features-section > .columns-wrapper > .column {
+    padding: 20px;
+    margin: 42px;
+    text-align: center;
+    border-radius: 5px solid transparent;
+    transition: all 0.3s ease-in-out;
+}
+.features-section > .columns-wrapper > .column:hover {
+    background-color: black;
+    color: #cbcbcb;
+    transform: scale(1.1);
+}

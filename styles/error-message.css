@@ -1,0 +1,39 @@
+
+.form-group {
+  position: relative;
+  margin-bottom: 28px;
+}
+
+.error-message {
+  display: block;
+  color: #c0392b;
+  font-size: 0.8rem;
+  font-family: 'Roboto', sans-serif;
+  margin-top: 6px;
+  min-height: 16px;
+  text-align: left;
+}
+
+input.input-error,
+textarea.input-error {
+  border: 1px solid #e74c3c !important;
+  background-color: #fff9f9 !important;
+  border-left: 4px solid #c0392b !important;
+}
+
+#form-status {
+  text-align: center;
+  margin-top: 15px;
+  font-family: 'Ubuntu Condensed', sans-serif;
+  font-size: 1.1rem;
+}
+
+.status-success {
+  color: #27ae60;
+  font-weight: bold;
+}
+
+.status-error {
+  color: #c0392b;
+  font-weight: bold;
+}
