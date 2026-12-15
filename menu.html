@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu+Condensed" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab" rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/204470e082.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="styles/common.css">
+    <link rel="stylesheet" href="styles/nav.css">
+    <link rel="stylesheet" href="styles/footer.css">
+    <link rel="stylesheet" href="styles/skewed-header.css">
+    <link rel="stylesheet" href="styles/square-grid.css">
+    <link rel="stylesheet" href="styles/helpers.css">
+    <link rel="stylesheet" href="styles/media-queries.css">
+  
+</head>
+<body>
+<div class="skewed-header">
+  <div class="header-bg" style="background-image: url('images/backgrounds/header2.jpg');"></div>
+
+  <div class="skewed-header-wrapper">
+    <div class="skewed-header-content">
+       <div class="heading-wrapper">
+         <h1> Menu </h1>
+       </div>
+
+       <div class="links-wrapper">
+      <div class="nav-link">
+        <a href="index.html">Home</a>
+        </div>
+        <div class="nav-link">
+        <a href="about.html">About</a>
+        </div>
+        <div class="nav-link">
+        <a href="menu.html">Menu</a>
+        </div>
+        <div class="nav-link">
+        <a href="contact.html">Contact</a>
+        </div>
+        <div class="nav-link">
+         <a href="faq.html">faq</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="filter-wrapper">
+    <button class="filter-btn active" data-category="all">All Items</button>
+    <button class="filter-btn" data-category="hot-drinks">Hot Drinks</button>
+    <button class="filter-btn" data-category="cold-drinks">Cold Drinks</button>
+    <button class="filter-btn" data-category="bakery">Bakery</button>
+    <button class="filter-btn" data-category="non-coffee">Non-Coffee</button>
+  </div>
+
+<div class="squares-wrapper">
+
+
+  <div class="squares">
+    <div class="square" data-category="cold-drinks">
+       <div class="img-wrapper">
+          <img src="images/squares/ice.coffee.jpg" alt="img1">
+       </div>
+      <div class="square-text-wrapper"> 
+        <a href="#Icy" name="Icy" class="anchor-link">
+        <h1>Icy</h1>
+        </a>
+        <ul>
+          <li>Iced Americano: 180₺.</li>
+          <li>Iced Latte: 210₺.</li>
+          <li>Cold Brew: 220₺.</li>
+          <li>Iced Mocha: 230₺.</li>
+          <li>Coffee Frappé: 240₺</li>
+        </ul>
+      </div>
+    </div>
+
+<div class="square" data-category="cold-drinks">
+      <div class="square-text-wrapper">
+        <a href="#Sweet" name="Sweet" class="anchor-link">
+        <h1>Sweet</h1>
+        </a>
+        <ul>
+          <li>Caramel Macchiato: 220₺.</li>
+          <li>Vanilla Latte:210₺.</li>
+          <li>Mocha: 220₺.</li>
+          <li>White Chocolate Mocha: 230₺.</li>
+          <li>Hazelnut Cappuccino: 215₺.</li>
+        </ul>
+      </div>
+ <div class="img-wrapper">
+          <img src="images/squares/sweet.coffee.jpg" alt="img2">
+       </div>
+    </div>
+    
+<div class="square" data-category="hot-drinks">
+       <div class="img-wrapper">
+          <img src="images/squares/hot.coffee.jpg" alt="img1">
+       </div>
+      <div class="square-text-wrapper">
+        <a href="#Hot" name="Hot" class="anchor-link">
+        <h1>Hot</h1>
+        </a>
+        <ul>
+          <li>Caffè Latte: 200₺.</li>
+          <li>Cappuccino: 200.</li>
+          <li>Flat White: 210₺.</li>
+          <li>Caffè Americano: 170₺.</li>
+          <li>Café au Lait: 180₺.</li>
+        </ul>
+      </div>
+    </div>
+
+<div class="square" data-category="hot-drinks">
+      <div class="square-text-wrapper">
+        <a href="#Strong" name="Strong" class="anchor-link">
+        <h1>Strong</h1>
+        </a>
+        <ul>
+          <li>Turkish Coffee : 150₺.</li>
+          <li>Espresso: 130₺.</li>
+          <li>Double Espresso: 160₺.</li>
+          <li>Ristretto: 140₺.</li>
+          <li>Red Eye: 220₺.</li>
+        </ul>
+      </div>
+ <div class="img-wrapper">
+          <img src="images/squares/black.coffee.jpg" alt="img2">
+       </div>
+    </div>
+
+  
+  <div class="square" data-category="bakery">
+       <div class="img-wrapper">
+          <img src="images/squares/croissant.jpg" alt="img1">
+       </div>
+      <div class="square-text-wrapper">
+        <a href="#Light Snack" name="Light Snack" class="anchor-link">
+        <h1>Light Snack</h1>
+        </a>
+        <ul>
+          <li>Butter Croissant: 140₺.</li>
+          <li>Chocolate Croissant: 160₺.</li>
+          <li>Almond Croissant: 190₺.</li>
+        
+        </ul>
+      </div>
+    </div>
+
+    <div class="square" data-category="bakery">
+      <div class="square-text-wrapper">
+        <a href="#Creamy" name="Creamy" class="anchor-link">
+        <h1>Creamy</h1>
+        </a>
+        <ul>
+          <li>Cheese Danish: 170₺.</li>
+          <li>Brownie: 170₺.</li>
+          <li>New York Cheesecake: 210₺.</li>
+          <li>Cinnamon Roll: 170₺</li>
+        </ul>
+      </div>
+ <div class="img-wrapper">
+          <img src="images/squares/cinnamon.rolls.jpg" alt="img2">
+       </div>
+    </div>
+
+     <div class="square" data-category="bakery">
+       <div class="img-wrapper">
+          <img src="images/squares/muffin.jpg" alt="img1">
+       </div>
+      <div class="square-text-wrapper">
+        <a href="#Small and Sweet" name="Small and Sweet" class="anchor-link">
+        <h1>Small and Sweet</h1>
+        </a>
+        <ul>
+          <li>Blueberry Muffin: 160₺.</li>
+          <li>Chocolate Muffin: 150₺.</li>
+          <li>Banana Walnut Muffin: 160₺.</li>
+          <li>Chocolate Chip Cookie: 120₺.</li>
+        </ul>
+      </div>
+    </div>
+
+    
+    <div class="square" data-category="non-coffee">
+      <div class="square-text-wrapper">
+        <a href="#Tea" name="Tea" class="anchor-link">
+        <h1>Tea</h1>
+        </a>
+        <ul>
+          <li>English Black: 90₺.</li>
+          <li>Earl Grey: 75₺.</li>
+          <li>Chai Latte: 80₺.</li>
+          <li>Chamomile: 80₺.</li>
+          <li>peppermint: 80₺.</li>
+        </ul>
+      </div>
+ <div class="img-wrapper">
+          <img src="images/squares/tea.jpg" alt="img2">
+       </div>
+    </div>
+    
+<div class="square" data-category="non-coffee">
+       <div class="img-wrapper">
+          <img src="images/squares/matcha.jpg" alt="img1">
+       </div>
+      <div class="square-text-wrapper">
+        <a href="#Matcha" name="Matcha" class="anchor-link">
+        <h1>Matcha</h1>
+        </a>
+        <ul>
+          <li>Iced Matcha Latte: 220₺.</li>
+          <li>Strawberry Matcha: 250₺.</li>
+          <li>CLassic Matcha Late: 210₺.</li>
+        </ul>
+      </div>
+    </div>
+
+<div class="square" data-category="non-coffee">
+      <div class="square-text-wrapper">
+        <a href="#Hot Chocolate" name="Hot Chocolate" class="anchor-link">
+        <h1>Hot Chocolate</h1>
+        </a>
+        <ul>
+          <li>Classic Hot Chocolate: 190₺.</li>
+          <li>Dark Hot Cocoa: 210₺.</li>
+          <li>White Hot Chocolate: 210₺.</li>
+        </ul>
+      </div>
+ <div class="img-wrapper">
+          <img src="images/squares/hot-chocolate.jpg" alt="img2">
+       </div>
+    </div>
+
+  </div>
+</div>
+<div class="footer">
+    <div class="logo-footer">
+      <img src="images/logos/logo2.jpeg" width="216" height="100%" alt="logo">
+    </div>
+    <div class="footer-phone-hours">
+      <span class="footer-phone">
+        555 555 5555
+      </span>
+
+      <span class="footer-hours">
+        10AM - Midnight
+      </span>
+    </div>
+      <div class="links-wrapper">
+      <div class="nav-link">
+        <a href="index.html">Home</a>
+        </div>
+        <div class="nav-link">
+        <a href="about.html">About</a>
+        </div>
+        <div class="nav-link">
+        <a href="menu.html">Menu</a>
+        </div>
+        <div class="nav-link">
+        <a href="contact.html">Contact</a>
+        </div>
+        <div class="nav-link">
+         <a href="faq.html">faq</a>
+        </div>
+      </div>
+      
+      <div class="social-media-icon-wrapper">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    
+    <div class="copyright">
+      <p>Copyright &copy; 2026 CoffeeCat.website &#124 all rights reserved</p>
+    </div>
+  </div>
+</div>
+<script src="js/script.js" defer></script>
+  </body>
+  </html>
